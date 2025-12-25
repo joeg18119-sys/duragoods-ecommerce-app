@@ -1,0 +1,47 @@
+export const theme = {
+  colors: {
+    primary: '#FF6B35',
+    secondary: '#004E89',
+    background: '#FFFFFF',
+    backgroundDark: '#0F1419',
+    surface: '#F5F5F5',
+    surfaceDark: '#1C1F26',
+    text: '#1A1A1A',
+    textSecondary: '#666666',
+    textDark: '#FFFFFF',
+    textSecondaryDark: '#A0A0A0',
+    border: '#E0E0E0',
+    borderDark: '#2A2E35',
+    error: '#E63946',
+    success: '#06D6A0',
+    warning: '#FFB703',
+    white: '#FFFFFF',
+    black: '#000000',
+  },
+  spacing: {
+    xs: 4,
+    sm: 8,
+    md: 16,
+    lg: 24,
+    xl: 32,
+    xxl: 48,
+  },
+  borderRadius: {
+    sm: 4,
+    md: 8,
+    lg: 12,
+    xl: 16,
+    round: 999,
+  },
+  fontSize: {
+    xs: 12,
+    sm: 14,
+    md: 16,
+    lg: 18,
+    xl: 20,
+    xxl: 24,
+    xxxl: 32,
+  },
+};
+
+export type Theme = typeof theme;
